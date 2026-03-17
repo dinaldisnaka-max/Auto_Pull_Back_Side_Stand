@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fully Mechanical Auto Pull-Back Side Stand</title>
+    <meta name="description" content="A modern, futuristic, fully mechanical auto pull-back side stand for motorcycles. Smart, safe, and low-cost.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome styling for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sound effect placeholder -->
+    <audio id="clickSound" src="https://www.soundjay.com/buttons/sounds/button-16.mp3" preload="auto"></audio>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">
+            <span class="logo-icon"><i class="fa-solid fa-gear"></i></span>
+            <span class="logo-text">AutoStand<span class="highlight">X</span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#problem" class="hover-glow">Problem</a></li>
+            <li><a href="#solution" class="hover-glow">Solution</a></li>
+            <li><a href="#features" class="hover-glow">Features</a></li>
+            <li><a href="#working" class="hover-glow">Mechanism</a></li>
+            <li><a href="#market-gap" class="hover-glow">Comparison</a></li>
+        </ul>
+        <button class="nav-btn btn-click">Pre-Order</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <!-- Background Wrapper for overlay and image (simulating video) -->
+        <div class="video-bg-wrapper">
+            <!-- Simulated background video using the generated AI image -->
+            <div class="hero-bg-image"></div>
+            <div class="overlay-grad"></div>
+            <!-- Canvas for particle effect -->
+            <canvas id="particles-canvas"></canvas>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title glitch-text" data-text="Fully Mechanical">Fully Mechanical</h1>
+            <h2 class="hero-subtitle">Auto Pull-Back Side Stand</h2>
+            <div class="tagline-container">
+                <span class="tag">Smart</span>
+                <span class="dot">•</span>
+                <span class="tag">Safe</span>
+                <span class="dot">•</span>
+                <span class="tag">Low-Cost</span>
+            </div>
+            
+            <a href="#working" class="btn primary-glowing-btn btn-click">
+                <i class="fa-solid fa-vr-cardboard"></i> Explore Product
+            </a>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </header>
+
+    <!-- 1. Problem Section -->
+    <section id="problem" class="section dark-bg">
+        <div class="container text-center section-header">
+            <h2 class="section-title">The <span class="highlight-yellow">Problem</span></h2>
+            <p class="section-desc">Traditional and electronic side stands have fatal flaws.</p>
+        </div>
+        <div class="container grid-4">
+            <div class="glass-card problem-card">
+                <div class="icon-warning glow-yellow"><i class="fa-solid fa-brain"></i></div>
+                <h3>Forgetfulness</h3>
+                <p>Riders often forget to retract the side stand before moving.</p>
+            </div>
+            <div class="glass-card problem-card">
+                <div class="icon-warning glow-red"><i class="fa-solid fa-car-burst"></i></div>
+                <h3>Accidents</h3>
+                <p>Deploying while riding at high speeds leads to fatal crashes.</p>
+            </div>
+            <div class="glass-card problem-card">
+                <div class="icon-warning glow-yellow"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                <h3>Unsafe Manual</h3>
+                <p>Manual retraction systems are inherently prone to human error.</p>
+            </div>
+            <div class="glass-card problem-card">
+                <div class="icon-warning glow-red"><i class="fa-solid fa-money-bill-wave"></i></div>
+                <h3>Costly Electronics</h3>
+                <p>Electronic sensor systems are expensive and prone to weather damage.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Solution Section -->
+    <section id="solution" class="section tech-bg">
+        <div class="container section-header text-center">
+            <h2 class="section-title">The <span class="highlight-blue">Solution</span></h2>
+            <p class="section-desc">A fully mechanical, foolproof auto pull-back system.</p>
+        </div>
+        <div class="container solution-content flex-center">
+            <div class="solution-text glass-card large-card">
+                <ul class="solution-list">
+                    <li>
+                        <i class="fa-solid fa-microchip auto-strikethrough"></i>
+                        <div>
+                            <h4>No Electronics Required</h4>
+                            <p>100% mechanical reliability without sensors or wiring.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-arrows-spin glow-blue spin-hover"></i>
+                        <div>
+                            <h4>Fully Mechanical Auto Pull-Back</h4>
+                            <p>Engages securely and retracts mechanically when conditions are met.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-wrench glow-yellow pulse-hover"></i>
+                        <div>
+                            <h4>Easy Installation & Retrofitting</h4>
+                            <p>Can be installed on any existing vehicle with minimal modifications.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Key Features Section -->
+    <section id="features" class="section dark-bg">
+        <div class="container section-header text-center">
+            <h2 class="section-title">Key <span class="highlight-blue">Features</span></h2>
+            <p class="section-desc">Engineered for maximum stability and safety.</p>
+        </div>
+        <div class="container grid-3">
+            <div class="feat-card glass-card hover-lift">
+                <div class="feat-icon"><i class="fa-solid fa-gears"></i></div>
+                <h3>Mechanical AND Logic</h3>
+                <p>Utilizes physical logic gates ensuring deployment only when safe.</p>
+            </div>
+            <div class="feat-card glass-card hover-lift">
+                <div class="feat-icon"><i class="fa-solid fa-cogs"></i></div>
+                <h3>Gear + Spring Mechanism</h3>
+                <p>High-tension springs and robust gears for seamless retraction.</p>
+            </div>
+            <div class="feat-card glass-card hover-lift">
+                <div class="feat-icon"><i class="fa-solid fa-arrows-alt-v"></i></div>
+                <h3>Tilt Sensing Rod</h3>
+                <p>A physical gravitational tilt rod detects the bike's angle.</p>
+            </div>
+            <div class="feat-card glass-card hover-lift">
+                <div class="feat-icon"><i class="fa-solid fa-lock"></i></div>
+                <h3>Clutch-Controlled Lock</h3>
+                <p>Linked securely to the clutch mechanism to prevent accidental folding.</p>
+            </div>
+            <div class="feat-card glass-card hover-lift">
+                <div class="feat-icon"><i class="fa-solid fa-rotate-left"></i></div>
+                <h3>Automatic Retraction</h3>
+                <p>Snaps back instantly as soon as optimal operating conditions are met.</p>
+            </div>
+            <div class="feat-card glass-card hover-lift">
+                <div class="feat-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>Fail-safe Design</h3>
+                <p>If any part breaks, the stand defaults to a safe riding position.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Working Principle -->
+    <section id="working" class="section tech-bg glow-section">
+        <div class="container section-header text-center">
+            <h2 class="section-title">Mechanical <span class="highlight-yellow">AND Gate</span> Mechanism</h2>
+            <p class="section-desc">How physical variables govern logical retraction.</p>
+        </div>
+        
+        <div class="container logic-flow-container">
+            <div class="logic-box glass-card pulse-blue">
+                <i class="fa-solid fa-motorcycle"></i>
+                <span>Bike Upright</span>
+            </div>
+            
+            <div class="logic-operator">
+                <i class="fa-solid fa-plus glow-yellow"></i>
+            </div>
+            
+            <div class="logic-box glass-card pulse-blue">
+                <i class="fa-solid fa-hand-sparkles"></i>
+                <span>Clutch Engaged</span>
+            </div>
+            
+            <div class="logic-arrow">
+                <div class="animated-arrow"></div>
+            </div>
+            
+            <div class="logic-box glass-card result-box glow-green">
+                <i class="fa-solid fa-check-double"></i>
+                <span>Stand Retracts</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CAD Model Showcase -->
+    <section id="cad" class="section dark-bg">
+        <div class="container section-header text-center">
+            <h2 class="section-title">Engineering <span class="highlight-blue">Blueprint</span></h2>
+            <p class="section-desc">Interactive holographic CAD model showcase.</p>
+        </div>
+        <div class="container">
+            <div class="cad-showcase glass-card">
+                <div class="cad-img-container">
+                    <!-- The generated CAD image will be placed here via CSS background -->
+                    <div class="cad-hologram-glow"></div>
+                </div>
+                <div class="cad-controls">
+                    <button class="btn-icon"><i class="fa-solid fa-rotate"></i> Rotate</button>
+                    <button class="btn-icon"><i class="fa-solid fa-magnifying-glass-plus"></i> Zoom</button>
+                    <button class="btn-icon"><i class="fa-solid fa-layer-group"></i> Explode</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Market Gap Section -->
+    <section id="market-gap" class="section tech-bg">
+        <div class="container section-header text-center">
+            <h2 class="section-title">Market <span class="highlight-yellow">Comparison</span></h2>
+            <p class="section-desc">Why our solution bridges the safety gap seamlessly.</p>
+        </div>
+        <div class="container grid-3 comparison-grid">
+            <div class="comp-card glass-card">
+                <div class="card-header basic">Standard Manual</div>
+                <ul class="comp-list">
+                    <li><i class="fa-solid fa-xmark text-red"></i> Unsafe</li>
+                    <li><i class="fa-solid fa-check text-green"></i> Low Cost</li>
+                    <li><i class="fa-solid fa-check text-green"></i> No Electronics</li>
+                    <li><i class="fa-solid fa-xmark text-red"></i> Prone to error</li>
+                </ul>
+            </div>
+            <div class="comp-card glass-card">
+                <div class="card-header electronic">Electronic / Sensor</div>
+                <ul class="comp-list">
+                    <li><i class="fa-solid fa-check text-green"></i> Safe</li>
+                    <li><i class="fa-solid fa-xmark text-red"></i> High Cost</li>
+                    <li><i class="fa-solid fa-xmark text-red"></i> Complex Wiring</li>
+                    <li><i class="fa-solid fa-xmark text-red"></i> Weather sensitive</li>
+                </ul>
+            </div>
+            <div class="comp-card glass-card premium-card pulse-glow-border">
+                <div class="card-header fully-mech">Our Solution</div>
+                <ul class="comp-list">
+                    <li><i class="fa-solid fa-check-double text-blue"></i> Extremely Safe</li>
+                    <li><i class="fa-solid fa-check-double text-blue"></i> Low Cost</li>
+                    <li><i class="fa-solid fa-check-double text-blue"></i> Mechanical Logic</li>
+                    <li><i class="fa-solid fa-check-double text-blue"></i> Highly Reliable</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Applications Section -->
+    <section id="applications" class="section dark-bg">
+        <div class="container section-header text-center">
+            <h2 class="section-title">Target <span class="highlight-blue">Applications</span></h2>
+        </div>
+        <div class="container apps-container">
+            <div class="app-item hover-lift">
+                <i class="fa-solid fa-motorcycle"></i>
+                <span>Motorcycles</span>
+            </div>
+            <div class="app-item hover-lift">
+                <i class="fa-solid fa-moped"></i>
+                <span>Scooters</span>
+            </div>
+            <div class="app-item hover-lift">
+                <i class="fa-solid fa-boxes-packing"></i>
+                <span>Delivery Bikes</span>
+            </div>
+            <div class="app-item hover-lift">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <span>Older Vehicles</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Advantages Section -->
+    <section id="advantages" class="section tech-bg">
+        <div class="container section-header text-center">
+            <h2 class="section-title">Core <span class="highlight-yellow">Advantages</span></h2>
+        </div>
+        <div class="container advantages-list grid-2">
+            <div class="adv-item glass-card slide-in">
+                <div class="check-icon glow-green"><i class="fa-solid fa-check"></i></div>
+                <div>
+                    <h4>Safer Riding</h4>
+                    <p>Prevents potentially fatal accidents automatically.</p>
+                </div>
+            </div>
+            <div class="adv-item glass-card slide-in">
+                <div class="check-icon glow-green"><i class="fa-solid fa-check"></i></div>
+                <div>
+                    <h4>Stable Parking</h4>
+                    <p>Guarantees solid resting ground without premature retraction.</p>
+                </div>
+            </div>
+            <div class="adv-item glass-card slide-in">
+                <div class="check-icon glow-green"><i class="fa-solid fa-check"></i></div>
+                <div>
+                    <h4>Low Cost</h4>
+                    <p>Minimal components result in highly affordable manufacturing.</p>
+                </div>
+            </div>
+            <div class="adv-item glass-card slide-in">
+                <div class="check-icon glow-green"><i class="fa-solid fa-check"></i></div>
+                <div>
+                    <h4>No Electronics</h4>
+                    <p>Zero chance of short circuits, drained batteries, or software bugs.</p>
+                </div>
+            </div>
+            <div class="adv-item glass-card slide-in full-width-adv">
+                <div class="check-icon glow-green"><i class="fa-solid fa-check"></i></div>
+                <div>
+                    <h4>Easy Manufacturing</h4>
+                    <p>Uses standard machining and readily available materials.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="glass-footer">
+        <div class="container text-center">
+            <h2 class="footer-logo">AutoStand<span class="highlight">X</span></h2>
+            <p>Revolutionizing two-wheeler safety through mechanical intelligence.</p>
+            <div class="social-links">
+                <a href="#" class="btn-click"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="btn-click"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="btn-click"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 AutoStandX Engineering. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
